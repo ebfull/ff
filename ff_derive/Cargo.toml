@@ -30,5 +30,11 @@ proc-macro2 = "1"
 quote = "1"
 syn = { version = "2", features = ["full"] }
 
+[patch.crates-io]
+# `ebfull/addchain` branch `bump-num-bigint` is a replica of
+# https://github.com/str4d/addchain/pull/3
+# that updates `addchain` to use `num_bigint 0.4`
+addchain = { git = "https://github.com/ebfull/addchain", rev = "da4099a81bc29c895f3ca0ebcaae21c860494c12" }
+
 [badges]
 maintenance = { status = "passively-maintained" }
